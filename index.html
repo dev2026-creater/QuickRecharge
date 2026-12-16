@@ -1,0 +1,254 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuickRecharge - Mobile Recharge</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+
+        <div class="logo">
+            ⚡ Quick<span>Recharge</span>
+        </div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#recharge">Recharge</a>
+            <a href="#plans">Plans</a>
+            <a href="#about">About</a>
+            <a href="#plans" onclick="showHistory(); return false;">History</a>
+        </nav>
+
+        <button class="login-btn" onclick="showLogin()" id="loginButton">
+            Login
+        </button>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <span class="tag">FAST • EASY • CONVENIENT</span>
+
+            <h1>
+                Recharge Your Mobile.
+                <span>Stay Connected.</span>
+            </h1>
+
+            <p>
+                Experience a simple and convenient way to
+                explore mobile recharge plans with QuickRecharge.
+            </p>
+
+            <a href="#recharge" class="main-btn">
+                Recharge Now →
+            </a>
+
+        </div>
+
+        <div class="hero-image">
+
+            <div class="phone-card">
+                <div class="phone">📱</div>
+
+                <h2>QuickRecharge</h2>
+                <p>Your recharge companion</p>
+
+                <div class="stats">
+
+                    <div>
+                        <h3>4+</h3>
+                        <small>Operators</small>
+                    </div>
+
+                    <div>
+                        <h3>Easy</h3>
+                        <small>Recharge</small>
+                    </div>
+
+                    <div>
+                        <h3>24/7</h3>
+                        <small>Access</small>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- RECHARGE SECTION -->
+    <section class="section" id="recharge">
+
+        <div class="heading">
+            <span class="tag">GET STARTED</span>
+            <h2>Mobile Recharge</h2>
+            <p>Enter your mobile details to explore recharge plans.</p>
+        </div>
+
+        <div class="recharge-box">
+
+            <form id="rechargeForm">
+
+                <label>Mobile Number</label>
+
+                <input
+                    type="tel"
+                    id="mobile"
+                    placeholder="Enter 10-digit mobile number"
+                    maxlength="10"
+                    required
+                >
+
+                <label>Select Operator</label>
+
+                <select id="operator" required>
+                    <option value="">Choose Operator</option>
+                    <option value="Jio">Jio</option>
+                    <option value="Airtel">Airtel</option>
+                    <option value="Vi">Vi</option>
+                    <option value="BSNL">BSNL</option>
+                </select>
+
+                <label>Select Circle</label>
+
+                <select id="circle" required>
+                    <option value="">Choose Circle</option>
+                    <option value="Maharashtra">Maharashtra & Goa</option>
+                    <option value="Andhra Pradesh">Andhra Pradesh & Telangana</option>
+                    <option value="Delhi">Delhi</option>
+                    <option value="Karnataka">Karnataka</option>
+                    <option value="Tamil Nadu">Tamil Nadu</option>
+                    <option value="Other">Other</option>
+                </select>
+
+                <button type="submit" class="main-btn full-btn">
+                    Find Recharge Plans →
+                </button>
+
+            </form>
+
+            <p class="demo-note">
+                Academic Project Prototype – No real recharge will be performed.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- PLANS SECTION -->
+    <section class="section plans-section" id="plans">
+
+        <div class="heading">
+            <span class="tag">EXPLORE PACKS</span>
+            <h2>Popular Recharge Plans</h2>
+            <p>Explore sample mobile recharge packages.</p>
+        </div>
+
+        <div class="plans-grid">
+
+            <div class="plan-card">
+                <span class="plan-tag">BASIC</span>
+                <h2>₹199</h2>
+                <p>1.5 GB / Day</p>
+                <p>28 Days Validity</p>
+                <p>Unlimited Calls*</p>
+
+                <button class="plan-btn" onclick="selectPlan(199)">
+                    Select Plan
+                </button>
+            </div>
+
+            <div class="plan-card popular">
+                <span class="plan-tag">POPULAR</span>
+                <h2>₹299</h2>
+                <p>2 GB / Day</p>
+                <p>28 Days Validity</p>
+                <p>Unlimited Calls*</p>
+
+                <button class="plan-btn" onclick="selectPlan(299)">
+                    Select Plan
+                </button>
+            </div>
+
+            <div class="plan-card">
+                <span class="plan-tag">PREMIUM</span>
+                <h2>₹599</h2>
+                <p>2 GB / Day</p>
+                <p>56 Days Validity</p>
+                <p>Unlimited Calls*</p>
+
+                <button class="plan-btn" onclick="selectPlan(599)">
+                    Select Plan
+                </button>
+            </div>
+
+        </div>
+
+        <p class="demo-note">
+            *Illustrative sample plans, not verified operator offers.
+        </p>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section class="section about" id="about">
+
+        <div class="heading">
+            <span class="tag">ABOUT US</span>
+            <h2>Why QuickRecharge?</h2>
+        </div>
+
+        <div class="about-grid">
+
+            <div class="about-card">
+                <h3>⚡ Simple</h3>
+                <p>Easy-to-use recharge interface.</p>
+            </div>
+
+            <div class="about-card">
+                <h3>📱 Convenient</h3>
+                <p>Explore multiple mobile operators.</p>
+            </div>
+
+            <div class="about-card">
+                <h3>📋 Organized</h3>
+                <p>View plans and recharge information.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <h2>⚡ QuickRecharge</h2>
+
+        <p>Mobile Recharge Management System</p>
+
+        <p>© 2026 QuickRecharge | Academic Project</p>
+
+        <p>Demo website – No actual recharge or payment.</p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
